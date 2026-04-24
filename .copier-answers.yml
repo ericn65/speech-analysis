@@ -1,0 +1,18 @@
+_commit: v1.0.0
+_src_path: gh:acceXible/py-template
+dependencies:
+- rich
+- numpy
+- python-dotenv
+- GitPython
+- librosa
+- pandas
+description: 'A Python project to analyse different aspects from speech. It can extract
+    different features from text and audio and analyse different aspects from it. '
+maintainers:
+-   email: saericquintana@gmail.com
+    name: Èric Quintana Aguasca
+max_python_version: ''
+min_python_version: '>=3.11'
+package_name: speech_analysis
+remote_repo_exists: false
